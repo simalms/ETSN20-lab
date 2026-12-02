@@ -27,9 +27,9 @@ public class MyFileReader {
           }
 
           reader.close();
-         } catch (IOException e) {
-          e.printStackTrace();
-         }
+          } catch (IOException e) {
+            System.err.println("Kunde inte läsa filen: " + e.getMessage());
+          }
         }
 
 }
