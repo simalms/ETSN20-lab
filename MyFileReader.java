@@ -28,7 +28,7 @@ public class MyFileReader {
 
           reader.close();
           } catch (IOException e) {
-            System.err.println("Kunde inte läsa filen: " + e.getMessage());
+            System.err.println("Could not read the file: " + e.getMessage());
           }
         }
 
